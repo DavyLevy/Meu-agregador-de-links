@@ -41,7 +41,7 @@ const AppCard = ({ name, description, href, testid }) => (
     href={href}
     target="_blank"
     rel="noopener noreferrer"
-    className="card-press fade-up no-underline block rounded-[24px] bg-[#0E0E10] text-white p-5 sm:p-6"
+    className="card-press fade-up no-underline block rounded-[24px] site-panel text-white p-5 sm:p-6"
   >
     <div className="flex items-start gap-4">
       <div
@@ -59,12 +59,7 @@ const AppCard = ({ name, description, href, testid }) => (
         </p>
         <div className="mt-4">
           <span
-            className="cta-pill inline-flex items-center gap-1.5 rounded-full text-white text-[12.5px] font-semibold px-4 py-2.5 leading-none"
-            style={{
-              backgroundColor: ACCENT,
-              boxShadow: `0 8px 20px -8px ${ACCENT}aa`,
-              color: "#062E1A",
-            }}
+            className="cta-pill bg-primary inline-flex items-center gap-1.5 rounded-full text-white text-[12.5px] font-semibold px-4 py-2.5 leading-none"
           >
             Abrir na Play Store
             <ArrowRightIcon size={14} />
@@ -82,20 +77,20 @@ export default function AppsAndroid() {
         <Link
           to="/apps"
           data-testid="back-to-apps"
-          className="inline-flex items-center gap-1 text-[13px] font-medium text-zinc-700 hover:text-black no-underline"
+          className="inline-flex items-center gap-1 text-[13px] font-medium text-slate-300 hover:text-white no-underline"
         >
           <ChevronLeftIcon size={18} />
           Voltar
         </Link>
 
         <header className="mt-5 fade-up">
-          <p className="text-[12px] uppercase tracking-[0.18em] text-zinc-500 font-semibold">
+          <p className="text-[12px] uppercase tracking-[0.18em] text-slate-400 font-semibold">
             Apps · Renda Extra
           </p>
-          <h1 className="mt-2 text-[26px] sm:text-[30px] font-extrabold tracking-tight text-black leading-tight uppercase">
+          <h1 className="mt-2 text-[26px] sm:text-[30px] font-extrabold tracking-tight text-white leading-tight uppercase">
             ANDROID
           </h1>
-          <p className="mt-2 text-[14px] text-zinc-600 leading-snug max-w-[340px]">
+          <p className="mt-2 text-[14px] text-slate-300 leading-snug max-w-[340px]">
             Clique para abrir cada app direto na Google Play Store.
           </p>
         </header>

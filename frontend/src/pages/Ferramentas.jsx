@@ -28,7 +28,7 @@ const ToolButton = ({ tool }) => (
     target="_blank"
     rel="noopener noreferrer"
     data-testid={`ferramenta-${tool.name.toLowerCase().replace(/\s+/g, "-").replace(/\./g, "")}`}
-    className="card-press flex items-center gap-3.5 rounded-2xl bg-[#0E0E10] text-white ring-1 ring-black/5 px-4 py-4 no-underline shadow-[0_10px_30px_-22px_rgba(0,0,0,0.5)]"
+    className="card-press flex items-center gap-3.5 rounded-2xl site-panel text-white ring-1 ring-black/5 px-4 py-4 no-underline shadow-[0_10px_30px_-22px_rgba(0,0,0,0.5)]"
   >
     <span
       className="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-xl font-extrabold text-[15px]"
@@ -47,7 +47,7 @@ const ToolButton = ({ tool }) => (
         </span>
       )}
     </span>
-    <span className="shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#FF7A1A] text-white">
+    <span className="shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-white">
       <ArrowRightIcon size={14} />
     </span>
   </a>
@@ -59,11 +59,11 @@ const PdfButton = ({ pdf }) => (
     target="_blank"
     rel="noopener noreferrer"
     data-testid="ferramenta-pdf"
-    className="card-press flex items-center gap-3.5 rounded-2xl bg-[#0E0E10] text-white ring-1 ring-black/5 px-4 py-4 no-underline shadow-[0_10px_30px_-22px_rgba(0,0,0,0.5)]"
+    className="card-press flex items-center gap-3.5 rounded-2xl site-panel text-white ring-1 ring-black/5 px-4 py-4 no-underline shadow-[0_10px_30px_-22px_rgba(0,0,0,0.5)]"
   >
     <span
-      className="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-xl text-[#FF7A1A]"
-      style={{ backgroundColor: "rgba(255,122,26,0.14)" }}
+      className="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-xl text-sky-400"
+      style={{ backgroundColor: "rgba(0,112,255,0.14)" }}
       aria-hidden="true"
     >
       <DocIcon size={18} />
@@ -78,7 +78,7 @@ const PdfButton = ({ pdf }) => (
         </span>
       )}
     </span>
-    <span className="shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#FF7A1A] text-white">
+    <span className="shrink-0 inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-white">
       <ArrowRightIcon size={14} />
     </span>
   </a>
@@ -94,16 +94,16 @@ export default function Ferramentas() {
         <main className="page-inner" data-testid="tools-not-found">
           <Link
             to="/videos"
-            className="inline-flex items-center gap-1 text-[13px] font-medium text-zinc-700 hover:text-black no-underline"
+            className="inline-flex items-center gap-1 text-[13px] font-medium text-slate-300 hover:text-white no-underline"
           >
             <ChevronLeftIcon size={18} />
             Voltar aos vídeos
           </Link>
           <div className="mt-10 text-center">
-            <h1 className="text-2xl font-bold text-black">
+            <h1 className="text-2xl font-bold text-white">
               Ferramentas não encontradas
             </h1>
-            <p className="mt-2 text-[14px] text-zinc-600">
+            <p className="mt-2 text-[14px] text-slate-300">
               O link que você acessou não existe mais ou foi movido.
             </p>
           </div>
@@ -121,24 +121,24 @@ export default function Ferramentas() {
         <Link
           to={`/${video.slug || `v/${video.id}`}`}
           data-testid="back-to-video"
-          className="inline-flex items-center gap-1 text-[13px] font-medium text-zinc-700 hover:text-black no-underline"
+          className="inline-flex items-center gap-1 text-[13px] font-medium text-slate-300 hover:text-white no-underline"
         >
           <ChevronLeftIcon size={18} />
           Voltar ao vídeo
         </Link>
 
         <header className="mt-5 fade-up">
-          <p className="text-[12px] uppercase tracking-[0.18em] text-zinc-500 font-semibold">
+          <p className="text-[12px] uppercase tracking-[0.18em] text-slate-400 font-semibold">
             Davy Levy · {category.shortLabel}
             {video.date ? ` · ${video.date}` : ""}
           </p>
           <h1
             data-testid="tools-page-title"
-            className="mt-2 text-[22px] sm:text-[26px] font-extrabold tracking-tight text-black leading-tight uppercase"
+            className="mt-2 text-[22px] sm:text-[26px] font-extrabold tracking-tight text-white leading-tight uppercase"
           >
             {video.title}
           </h1>
-          <p className="mt-2 text-[13.5px] text-zinc-600 leading-snug max-w-[340px]">
+          <p className="mt-2 text-[13.5px] text-slate-300 leading-snug max-w-[340px]">
             Todas as ferramentas citadas neste vídeo, reunidas aqui. É só tocar
             para abrir.
           </p>
@@ -150,7 +150,7 @@ export default function Ferramentas() {
             target="_blank"
             rel="noopener noreferrer"
             data-testid="tools-watch-video"
-            className="cta-pill mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#FF7A1A] hover:bg-[#FF8A33] text-white text-[13px] font-semibold px-4 py-3 leading-none no-underline"
+            className="cta-pill mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary hover:bg-blue-600 text-white text-[13px] font-semibold px-4 py-3 leading-none no-underline"
           >
             <span aria-hidden="true">🎬</span>
             Assistir ao Vídeo
@@ -166,8 +166,8 @@ export default function Ferramentas() {
           {hasTools &&
             video.tools.map((t) => <ToolButton key={t.name} tool={t} />)}
           {!hasTools && !video.pdf && (
-            <div className="rounded-2xl bg-white ring-1 ring-black/5 px-4 py-5 text-center">
-              <p className="text-[13px] text-zinc-600 leading-snug">
+            <div className="rounded-2xl bg-slate-900 ring-1 ring-black/5 px-4 py-5 text-center">
+              <p className="text-[13px] text-slate-300 leading-snug">
                 Este tutorial usa apenas ferramentas nativas do seu celular —
                 nenhum app extra é necessário.
               </p>

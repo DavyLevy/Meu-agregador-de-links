@@ -20,7 +20,7 @@ const PlatformCard = ({
   <Link
     to={to}
     data-testid={testid}
-    className="card-press fade-up no-underline block rounded-[24px] bg-[#0E0E10] text-white p-5 sm:p-6"
+    className="card-press fade-up no-underline block rounded-[24px] site-panel text-white p-5 sm:p-6"
   >
     <div className="flex items-stretch gap-4">
       <div className="shrink-0 self-center">
@@ -45,11 +45,7 @@ const PlatformCard = ({
         </div>
         <div className="mt-4">
           <span
-            className="cta-pill inline-flex items-center gap-1.5 rounded-full text-white text-[12.5px] font-semibold px-4 py-2.5 leading-none"
-            style={{
-              backgroundColor: ringColor,
-              boxShadow: `0 8px 20px -8px ${ringColor}aa`,
-            }}
+            className="cta-pill bg-primary inline-flex items-center gap-1.5 rounded-full text-white text-[12.5px] font-semibold px-4 py-2.5 leading-none"
           >
             {ctaLabel}
             <ArrowRightIcon size={14} />
@@ -67,20 +63,20 @@ export default function Apps() {
         <Link
           to="/"
           data-testid="back-to-home"
-          className="inline-flex items-center gap-1 text-[13px] font-medium text-zinc-700 hover:text-black no-underline"
+          className="inline-flex items-center gap-1 text-[13px] font-medium text-slate-300 hover:text-white no-underline"
         >
           <ChevronLeftIcon size={18} />
           Voltar
         </Link>
 
         <header className="mt-5 fade-up">
-          <p className="text-[12px] uppercase tracking-[0.18em] text-zinc-500 font-semibold">
+          <p className="text-[12px] uppercase tracking-[0.18em] text-slate-400 font-semibold">
             Davy Levy · Freela
           </p>
-          <h1 className="mt-2 text-[26px] sm:text-[30px] font-extrabold tracking-tight text-black leading-tight uppercase">
+          <h1 className="mt-2 text-[26px] sm:text-[30px] font-extrabold tracking-tight text-white leading-tight uppercase">
             APPS PARA RENDA EXTRA
           </h1>
-          <p className="mt-2 text-[14px] text-zinc-600 leading-snug max-w-[340px]">
+          <p className="mt-2 text-[14px] text-slate-300 leading-snug max-w-[340px]">
             Escolha o sistema do seu celular pra ver os melhores apps de freela
             e trampo por conta.
           </p>

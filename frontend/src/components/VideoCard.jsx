@@ -42,7 +42,7 @@ export const VideoCard = ({ video, categoryEmoji }) => {
   return (
     <article
       data-testid={`video-${video.id}`}
-      className="fade-up rounded-[24px] bg-[#0E0E10] text-white p-5 sm:p-6 shadow-[0_16px_40px_-24px_rgba(0,0,0,0.45)]"
+      className="fade-up rounded-[24px] site-panel text-white p-5 sm:p-6 shadow-[0_16px_40px_-24px_rgba(0,0,0,0.45)]"
     >
       {video.date && (
         <span
@@ -70,7 +70,7 @@ export const VideoCard = ({ video, categoryEmoji }) => {
             target="_blank"
             rel="noopener noreferrer"
             data-testid={`watch-${video.id}`}
-            className="cta-pill inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#FF7A1A] hover:bg-[#FF8A33] text-white text-[13px] font-semibold px-4 py-3 leading-none no-underline"
+            className="cta-pill inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary hover:bg-blue-600 text-white text-[13px] font-semibold px-4 py-3 leading-none no-underline"
           >
             <span aria-hidden="true">🎬</span>
             Assistir ao Vídeo
@@ -92,7 +92,7 @@ export const VideoCard = ({ video, categoryEmoji }) => {
           <Link
             to={`/ferramentas/${video.slug || video.id}`}
             data-testid={`access-tools-${video.id}`}
-            className="cta-pill inline-flex w-full items-center justify-center gap-2 rounded-full bg-white text-black text-[13px] font-semibold px-4 py-3 leading-none no-underline hover:bg-zinc-100"
+            className="cta-pill inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary text-white text-[13px] font-semibold px-4 py-3 leading-none no-underline hover:bg-blue-600"
           >
             <WrenchIcon size={15} />
             Acessar Ferramentas

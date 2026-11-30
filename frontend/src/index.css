@@ -8,8 +8,8 @@ body {
         "Helvetica Neue", sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    background-color: #f5f5f7;
-    color: #0a0a0a;
+    background-color: #05080d;
+    color: #f5f7fa;
 }
 
 code {
@@ -19,25 +19,25 @@ code {
 
 @layer base {
     :root {
-        --background: 0 0% 100%;
-        --foreground: 0 0% 3.9%;
-        --card: 0 0% 100%;
-        --card-foreground: 0 0% 3.9%;
-        --popover: 0 0% 100%;
-        --popover-foreground: 0 0% 3.9%;
-        --primary: 0 0% 9%;
-        --primary-foreground: 0 0% 98%;
-        --secondary: 0 0% 96.1%;
-        --secondary-foreground: 0 0% 9%;
-        --muted: 0 0% 96.1%;
-        --muted-foreground: 0 0% 45.1%;
-        --accent: 0 0% 96.1%;
-        --accent-foreground: 0 0% 9%;
+        --background: 216 44% 4%;
+        --foreground: 210 25% 97%;
+        --card: 216 35% 8%;
+        --card-foreground: 210 25% 97%;
+        --popover: 216 35% 8%;
+        --popover-foreground: 210 25% 97%;
+        --primary: 216 100% 46%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 217 32% 17%;
+        --secondary-foreground: 210 25% 97%;
+        --muted: 217 32% 17%;
+        --muted-foreground: 215 20% 70%;
+        --accent: 217 32% 17%;
+        --accent-foreground: 210 25% 97%;
         --destructive: 0 84.2% 60.2%;
         --destructive-foreground: 0 0% 98%;
-        --border: 0 0% 89.8%;
-        --input: 0 0% 89.8%;
-        --ring: 0 0% 3.9%;
+        --border: 213 40% 23%;
+        --input: 213 40% 23%;
+        --ring: 199 95% 60%;
         --radius: 0.5rem;
     }
 }
@@ -51,7 +51,7 @@ code {
 /* Page-level helpers */
 .page-shell {
     min-height: 100dvh;
-    background-color: #f5f5f7;
+    background-color: #05080d;
     display: flex;
     justify-content: center;
 }
@@ -88,7 +88,7 @@ code {
 
 .card-press:hover {
     transform: translateY(-2px);
-    box-shadow: 0 12px 28px -16px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 12px 28px -16px rgba(0, 112, 255, 0.2);
 }
 
 .card-press:active {
@@ -101,12 +101,12 @@ code {
         transform 0.15s ease,
         background-color 0.15s ease,
         box-shadow 0.15s ease;
-    box-shadow: 0 8px 20px -8px rgba(255, 122, 0, 0.55);
+    box-shadow: 0 8px 20px -8px rgba(0, 112, 255, 0.3);
 }
 
 .cta-pill:hover {
     transform: translateY(-1px);
-    box-shadow: 0 12px 24px -8px rgba(255, 122, 0, 0.7);
+    box-shadow: 0 12px 24px -8px rgba(0, 112, 255, 0.45);
 }
 
 /* Social icon hover */
@@ -132,4 +132,25 @@ code {
 
 [data-debug-wrapper="true"] {
     display: contents !important;
+}
+
+/* Shared identity across every route; brand artwork is never filtered or recoloured. */
+:root { color-scheme: dark; }
+.page-shell {
+    background-image: radial-gradient(ellipse at top, rgba(0, 112, 255, .10), transparent 540px);
+}
+.site-panel {
+    background: linear-gradient(145deg, #0d1522, #090d14);
+    border: 1px solid #203650;
+}
+.cta-pill { background-color: hsl(var(--primary)); color: #fff; }
+.cta-pill:hover { background-color: #145ee8; }
+a:focus-visible, button:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 4px;
+}
+.social-icon-btn { color-scheme: light; }
+@media (prefers-reduced-motion: reduce) {
+    .fade-up { animation: none; }
+    .card-press, .cta-pill, .social-icon-btn { transition: none; }
 }

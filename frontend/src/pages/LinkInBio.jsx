@@ -67,7 +67,7 @@ const DarkCardLink = ({
   const content = (
     <article
       data-testid={testid}
-      className="card-press relative overflow-hidden rounded-[24px] bg-[#0E0E10] text-white p-5 sm:p-6 flex items-stretch gap-4 sm:gap-5 fade-up"
+      className="card-press relative overflow-hidden rounded-[24px] site-panel text-white p-5 sm:p-6 flex items-stretch gap-4 sm:gap-5 fade-up"
     >
       <div className="flex-1 min-w-0 flex flex-col justify-between">
         <div>
@@ -81,7 +81,7 @@ const DarkCardLink = ({
         <div className="mt-4">
           <span
             data-testid={`${testid}-cta`}
-            className="cta-pill inline-flex items-center gap-1.5 rounded-full bg-[#FF7A1A] hover:bg-[#FF8A33] text-white text-[12.5px] sm:text-[13px] font-semibold px-4 py-2.5 leading-none"
+            className="cta-pill inline-flex items-center gap-1.5 rounded-full bg-primary hover:bg-blue-600 text-white text-[12.5px] sm:text-[13px] font-semibold px-4 py-2.5 leading-none"
           >
             {ctaLabel}
             <ArrowRightIcon size={14} />
@@ -138,7 +138,7 @@ export default function LinkInBio() {
         {/* Header */}
         <header className="flex flex-col items-center text-center fade-up">
           <div className="relative">
-            <div className="absolute -inset-1 rounded-full bg-gradient-to-br from-orange-300/40 via-zinc-300/30 to-zinc-900/40 blur-md" />
+            <div className="absolute -inset-1 rounded-full bg-gradient-to-br from-blue-500/40 via-sky-400/20 to-emerald-400/20 blur-md" />
             <img
               data-testid="profile-photo"
               src={PROFILE_IMG}
@@ -151,13 +151,13 @@ export default function LinkInBio() {
 
           <h1
             data-testid="profile-name"
-            className="mt-5 text-[26px] sm:text-[28px] font-extrabold tracking-tight text-black"
+            className="mt-5 text-[26px] sm:text-[28px] font-extrabold tracking-tight text-white"
           >
             Davy Levy
           </h1>
           <p
             data-testid="profile-bio"
-            className="mt-1.5 text-[14px] sm:text-[14.5px] leading-snug text-zinc-600 max-w-[320px]"
+            className="mt-1.5 text-[14px] sm:text-[14.5px] leading-snug text-slate-300 max-w-[320px]"
           >
             Estrategista Digital. Ajudo você a proteger seus dados e sua
             privacidade.
@@ -276,11 +276,11 @@ export default function LinkInBio() {
 
         {/* Footer */}
         <footer className="mt-10 flex flex-col items-center gap-3">
-          <p className="text-[12px] text-zinc-500">Apenas para parcerias</p>
+          <p className="text-[12px] text-slate-400">Apenas para parcerias</p>
           <a
             href="mailto:parceriasdavytech@gmail.com"
             data-testid="partnership-email"
-            className="inline-flex items-center gap-2 text-[12.5px] text-zinc-700 hover:text-black"
+            className="inline-flex items-center gap-2 text-[12.5px] text-slate-300 hover:text-white"
           >
             <MailIcon size={14} />
             parceriasdavytech@gmail.com

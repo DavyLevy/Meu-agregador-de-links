@@ -49,14 +49,14 @@ export default function VideoSingle() {
         <main className="page-inner" data-testid="video-not-found">
           <Link
             to="/videos"
-            className="inline-flex items-center gap-1 text-[13px] font-medium text-zinc-700 hover:text-black no-underline"
+            className="inline-flex items-center gap-1 text-[13px] font-medium text-slate-300 hover:text-white no-underline"
           >
             <ChevronLeftIcon size={18} />
             Voltar aos vídeos
           </Link>
           <div className="mt-10 text-center">
-            <h1 className="text-2xl font-bold text-black">Vídeo não encontrado</h1>
-            <p className="mt-2 text-[14px] text-zinc-600">
+            <h1 className="text-2xl font-bold text-white">Vídeo não encontrado</h1>
+            <p className="mt-2 text-[14px] text-slate-300">
               O link que você acessou não existe mais ou foi movido.
             </p>
           </div>
@@ -99,20 +99,20 @@ export default function VideoSingle() {
         <Link
           to="/videos"
           data-testid="back-to-videos"
-          className="inline-flex items-center gap-1 text-[13px] font-medium text-zinc-700 hover:text-black no-underline"
+          className="inline-flex items-center gap-1 text-[13px] font-medium text-slate-300 hover:text-white no-underline"
         >
           <ChevronLeftIcon size={18} />
           Ver todos os vídeos
         </Link>
 
         <header className="mt-5 fade-up">
-          <p className="text-[12px] uppercase tracking-[0.18em] text-zinc-500 font-semibold">
+          <p className="text-[12px] uppercase tracking-[0.18em] text-slate-400 font-semibold">
             Davy Levy · {category.shortLabel}
           </p>
-          <h1 className="mt-2 text-[24px] sm:text-[28px] font-extrabold tracking-tight text-black leading-tight uppercase">
+          <h1 className="mt-2 text-[24px] sm:text-[28px] font-extrabold tracking-tight text-white leading-tight uppercase">
             {video.title}
           </h1>
-          <p className="mt-2 text-[13.5px] text-zinc-600 leading-snug max-w-[340px]">
+          <p className="mt-2 text-[13.5px] text-slate-300 leading-snug max-w-[340px]">
             Assista ao vídeo e acesse as ferramentas citadas — tudo num link só
             pra você compartilhar.
           </p>
@@ -124,15 +124,15 @@ export default function VideoSingle() {
 
         {/* Share block */}
         <section
-          className="mt-6 rounded-[24px] bg-white ring-1 ring-black/5 shadow-[0_10px_30px_-20px_rgba(0,0,0,0.2)] p-4 sm:p-5"
+          className="mt-6 rounded-[24px] bg-slate-900 ring-1 ring-black/5 shadow-[0_10px_30px_-20px_rgba(0,0,0,0.2)] p-4 sm:p-5"
           data-testid="share-block"
         >
-          <p className="text-[11.5px] uppercase tracking-[0.14em] text-zinc-500 font-semibold">
+          <p className="text-[11.5px] uppercase tracking-[0.14em] text-slate-400 font-semibold">
             Link para compartilhar
           </p>
           <div className="mt-2 flex items-center gap-2">
-            <div className="flex-1 min-w-0 rounded-full bg-zinc-100 px-4 py-2.5">
-              <p className="text-[12.5px] text-zinc-700 truncate font-medium">
+            <div className="flex-1 min-w-0 rounded-full bg-slate-800 px-4 py-2.5">
+              <p className="text-[12.5px] text-slate-300 truncate font-medium">
                 {shareUrl}
               </p>
             </div>
@@ -142,8 +142,8 @@ export default function VideoSingle() {
               data-testid="copy-share-link"
               className={`shrink-0 inline-flex items-center gap-1.5 rounded-full px-4 py-2.5 text-[12.5px] font-semibold transition-all leading-none ${
                 copied
-                  ? "bg-emerald-500 text-white"
-                  : "bg-black text-white hover:bg-zinc-800"
+                  ? "bg-emerald-400 text-black"
+                  : "bg-primary text-white hover:bg-blue-600"
               }`}
               aria-label="Copiar link"
             >

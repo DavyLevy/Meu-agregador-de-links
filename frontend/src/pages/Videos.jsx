@@ -38,8 +38,8 @@ const CategoryTabs = ({ categories, active, onChange }) => {
               onClick={() => onChange(c.id)}
               className={`shrink-0 rounded-full px-4 py-2.5 text-[12.5px] font-semibold leading-none inline-flex items-center gap-1.5 transition-all duration-150 ${
                 isActive
-                  ? "bg-[#0E0E10] text-white shadow-[0_10px_20px_-10px_rgba(0,0,0,0.5)]"
-                  : "bg-white text-zinc-700 ring-1 ring-black/5 hover:bg-zinc-50"
+                  ? "bg-primary text-white shadow-[0_10px_20px_-10px_rgba(0,0,0,0.5)]"
+                  : "bg-slate-900 text-slate-300 ring-1 ring-black/5 hover:bg-slate-800"
               }`}
             >
               <span aria-hidden="true">{c.emoji}</span>
@@ -48,7 +48,7 @@ const CategoryTabs = ({ categories, active, onChange }) => {
                 className={`ml-1 rounded-full px-1.5 py-0.5 text-[10px] font-bold ${
                   isActive
                     ? "bg-white/15 text-white"
-                    : "bg-zinc-100 text-zinc-500"
+                    : "bg-slate-800 text-slate-400"
                 }`}
               >
                 {c.videos.length}
@@ -71,20 +71,20 @@ export default function Videos() {
         <Link
           to="/"
           data-testid="back-to-home"
-          className="inline-flex items-center gap-1 text-[13px] font-medium text-zinc-700 hover:text-black no-underline"
+          className="inline-flex items-center gap-1 text-[13px] font-medium text-slate-300 hover:text-white no-underline"
         >
           <ChevronLeftIcon size={18} />
           Voltar
         </Link>
 
         <header className="mt-5 fade-up">
-          <p className="text-[12px] uppercase tracking-[0.18em] text-zinc-500 font-semibold">
+          <p className="text-[12px] uppercase tracking-[0.18em] text-slate-400 font-semibold">
             Davy Levy · Instagram
           </p>
-          <h1 className="mt-2 text-[26px] sm:text-[30px] font-extrabold tracking-tight text-black leading-tight uppercase">
+          <h1 className="mt-2 text-[26px] sm:text-[30px] font-extrabold tracking-tight text-white leading-tight uppercase">
             MEUS VÍDEOS
           </h1>
-          <p className="mt-2 text-[13.5px] text-zinc-600 leading-snug max-w-[340px]">
+          <p className="mt-2 text-[13.5px] text-slate-300 leading-snug max-w-[340px]">
             Reels organizados por categoria. Toque em "Acessar Ferramentas" para
             ver os sites citados em cada vídeo.
           </p>
@@ -103,7 +103,7 @@ export default function Videos() {
           <span className="text-xl" aria-hidden="true">
             {activeCat.emoji}
           </span>
-          <h2 className="text-[13.5px] font-bold text-black uppercase tracking-wider">
+          <h2 className="text-[13.5px] font-bold text-white uppercase tracking-wider">
             {activeCat.label}
           </h2>
         </div>
