@@ -205,6 +205,8 @@ export default function LinkInBio() {
             }
           />
 
+          <DarkCardLink to="/loja" title="MINHA LOJA" description="Meus achados favoritos, organizados para você." ctaLabel="Explorar produtos" testid="card-loja" rightSlot={<IconBox><span aria-hidden="true" className="text-5xl">🛍️</span></IconBox>} />
+
           <DarkCardLink
             to="/carteirinha"
             title="CARTEIRINHA DE ESTUDANTE"

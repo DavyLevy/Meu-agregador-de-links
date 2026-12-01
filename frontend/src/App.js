@@ -1,3 +1,4 @@
+import Loja from "@/pages/Loja";
 import Carteirinha from "@/pages/Carteirinha";
 import Kiva from "@/pages/Kiva";
 import "@/App.css";
@@ -18,6 +19,7 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<LinkInBio />} />
+          <Route path="/loja/*" element={<Loja />} />
           <Route path="/carteirinha" element={<Carteirinha />} />
           <Route path="/kiva-ai" element={<Kiva />} />
           <Route path="/promocoes" element={<Promocoes />} />
