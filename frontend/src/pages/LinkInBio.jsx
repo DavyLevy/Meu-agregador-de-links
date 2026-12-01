@@ -206,6 +206,15 @@ export default function LinkInBio() {
           />
 
           <DarkCardLink
+            to="/carteirinha"
+            title="CARTEIRINHA DE ESTUDANTE"
+            description="Veja o passo a passo e os links para solicitar sua carteirinha."
+            ctaLabel="Ver como fazer"
+            testid="card-carteirinha"
+            rightSlot={<IconBox><span aria-hidden="true" className="text-5xl">🎓</span></IconBox>}
+          />
+
+          <DarkCardLink
             to="/kiva-ai"
             title="KIVA AI"
             description="Crie vídeos publicitários para divulgar e vender seus produtos utilizando inteligência artificial."
