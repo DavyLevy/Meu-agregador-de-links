@@ -4,7 +4,7 @@ import "./carteirinha.css";
 
 // Preencher apenas com os links e vídeos aprovados por Davy.
 export const studentResources = {
-  course: "",
+  course: "https://moodle.ifrs.edu.br/",
   digital: "https://payment.ticto.app/O2B4D11CF?first=1&hash=PEED80&pid=AF604D991A&redirect=1",
   physical: "https://payment.ticto.app/O7BF2F445?first=1&hash=PEED80&pid=AF604D991A&redirect=1",
   documents: "",
