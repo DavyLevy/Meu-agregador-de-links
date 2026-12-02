@@ -1,3 +1,4 @@
+import HubCapture from "@/pages/HubCapture";
 import Loja from "@/pages/Loja";
 import Carteirinha from "@/pages/Carteirinha";
 import Kiva from "@/pages/Kiva";
@@ -19,6 +20,7 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<LinkInBio />} />
+          <Route path="/hub-capture" element={<HubCapture />} />
           <Route path="/loja/*" element={<Loja />} />
           <Route path="/carteirinha" element={<Carteirinha />} />
           <Route path="/kiva-ai" element={<Kiva />} />
