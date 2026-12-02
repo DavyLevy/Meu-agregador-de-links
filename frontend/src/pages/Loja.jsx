@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import './loja.css';
-const categories = [['eletronicos','Eletrônicos','⌚'],['casa','Utensílios de casa','🏠'],['cama-banho','Cama e banho','🛏️'],['roupa-masculina','Roupa masculina','👕'],['roupa-feminina','Roupa feminina','👗'],['perfumaria','Perfumaria','🧴'],['maquiagem','Maquiagem','💄']];
+import CreatinaGrowth, { CreatinaCard } from './CreatinaGrowth';
+const categories = [['eletronicos','Eletrônicos','⌚'],['suplementos','Suplementos','💪'],['casa','Utensílios de casa','🏠'],['cama-banho','Cama e banho','🛏️'],['roupa-masculina','Roupa masculina','👕'],['roupa-feminina','Roupa feminina','👗'],['perfumaria','Perfumaria','🧴'],['maquiagem','Maquiagem','💄']];
 const photos=[1,2,3,4].map(n=>`/produtos/apple-watch-rosa/${n}.webp`);
 const title='Apple Watch 46 mm – Alumínio Rosa Dourado';
 const benefits=['Bateria com autonomia de até 24 horas.','Monitoramento da frequência cardíaca e dos sinais vitais.','Acompanhamento e pontuação da qualidade do sono.','Monitoramento de atividades físicas e exercícios.','Tela super-resistente.','Integração com iPhone e recebimento de notificações.','Carregamento magnético rápido.','Design premium em alumínio rosa dourado.'];
@@ -9,6 +10,7 @@ export default function Loja(){
  const {pathname}=useLocation(); const [selected,setSelected]=useState(0);
  const product=pathname==='/loja/eletronicos/apple-watch-rosa';
  const slug=pathname.split('/')[2]; const category=categories.find(c=>c[0]===slug);
+ if(pathname==='/loja/suplementos/creatina-growth-500g') return <CreatinaGrowth />;
  return <div className="page-shell"><main className="page-inner shop">
  <Link className="shop-back" to={product?'/loja/eletronicos':category?'/loja':'/'}>{product?'Voltar para Eletrônicos':category?'Todas as categorias':'Voltar ao início'}</Link>
  <p className="shop-kicker">SELEÇÃO DO DAVY LEVY</p>
@@ -20,6 +22,6 @@ export default function Loja(){
  <section className="shop-panel"><h2>Conteúdo da embalagem</h2><ul><li>1 Apple Watch.</li><li>1 pulseira esportiva.</li><li>1 cabo magnético para recarga rápida USB-C.</li></ul></section>
  <p>Tecnologia, saúde, conectividade e sofisticação em um único dispositivo.</p>
  <section className="shop-panel shop-purchase"><p>Disponível na Amazon</p><h2>R$ 3.598,20 à vista</h2><p>No Pix ou NuPay (Débito ou Limite Adicional).<br />Ou 10x de R$ 399,80 sem juros.<br />Total parcelado: R$ 3.998,00.</p><a className="shop-cta" href="https://amzzn.me/6Zo4EJez39zy" target="_blank" rel="sponsored noopener noreferrer">Comprar esse produto</a><small>A compra é concluída na loja parceira. Preço informado em 30/11/2026, sujeito a alteração. Confira o modelo, o preço e a disponibilidade no anúncio. Este é um link de afiliado.</small></section>
- </>:category?<><h1>{category[1]}</h1><p>Escolha um produto para conhecer os detalhes.</p>{slug==='eletronicos'?<div className="shop-grid"><Link className="shop-product" to="/loja/eletronicos/apple-watch-rosa"><img src={photos[0]} alt={title}/><div><small>AMAZON</small><h2>{title}</h2><p><strong>R$ 3.598,20</strong><br />à vista</p><span>Ver produto</span></div></Link></div>:<div className="shop-panel"><h2>Novos achados em breve</h2><p>Os produtos desta categoria serão adicionados aqui.</p></div>}</>:<><h1>Minha Loja</h1><p>Encontre seus próximos favoritos. Escolha uma categoria para começar.</p><div className="shop-grid">{categories.map(([id,name,icon])=><Link className="shop-category" key={id} to={`/loja/${id}`}><span aria-hidden="true">{icon}</span><h2>{name}</h2><small>{id==='eletronicos'?'Explorar produtos':'Em breve'}</small></Link>)}</div></>}
+ </>:category?<><h1>{category[1]}</h1><p>Escolha um produto para conhecer os detalhes.</p>{slug==='eletronicos'?<div className="shop-grid"><Link className="shop-product" to="/loja/eletronicos/apple-watch-rosa"><img src={photos[0]} alt={title}/><div><small>AMAZON</small><h2>{title}</h2><p><strong>R$ 3.598,20</strong><br />à vista</p><span>Ver produto</span></div></Link></div>:slug==='suplementos'?<div className="shop-grid"><CreatinaCard /></div>:<div className="shop-panel"><h2>Novos achados em breve</h2><p>Os produtos desta categoria serão adicionados aqui.</p></div>}</>:<><h1>Minha Loja</h1><p>Encontre seus próximos favoritos. Escolha uma categoria para começar.</p><div className="shop-grid">{categories.map(([id,name,icon])=><Link className="shop-category" key={id} to={`/loja/${id}`}><span aria-hidden="true">{icon}</span><h2>{name}</h2><small>{['eletronicos','suplementos'].includes(id)?'Explorar produtos':'Em breve'}</small></Link>)}</div></>}
  </main></div>
 }
