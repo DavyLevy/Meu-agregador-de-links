@@ -9,7 +9,7 @@ export default function LevyPromos() {
     return () => { document.title = previous; };
   }, []);
   return <div className="lp-campaign"><main className="lp-content">
-    <header className="lp-brand"><div className="lp-monogram" aria-hidden="true">DL</div><div><strong>LEVY<span> PROMOS</span></strong><p>ACHADOS DO DAVY LEVY</p></div></header>
+    <header className="lp-brand"><div className="lp-brand-copy"><strong>LEVY<span> PROMOS</span></strong><p>ACHADOS DO DAVY LEVY</p></div></header>
     <section className="lp-hero">
       <p className="lp-badge"><i aria-hidden="true" /> SEU PRÓXIMO ACHADO ESTÁ AQUI</p>
       <h1>Pare de pagar caro.<br /><span>Comece a aproveitar.</span></h1>

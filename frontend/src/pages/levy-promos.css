@@ -39,3 +39,39 @@
 }
 
 .lp-campaign .lp-category-grid>div{padding:0;gap:0;overflow:hidden;cursor:default}.lp-category-grid img{display:block;width:100%;height:auto}.lp-category-grid strong{display:block;padding:16px;min-height:72px;box-sizing:border-box}.lp-category-grid>div:last-child strong{min-height:0}
+/* Center the campaign identity and headline across the full mobile layout. */
+.lp-brand{
+  justify-content:center;
+  text-align:center;
+  margin-bottom:22px;
+}
+.lp-brand-copy{width:100%;}
+.lp-brand strong{
+  display:block;
+  font-size:clamp(30px,8vw,50px);
+  line-height:1.05;
+  letter-spacing:.02em;
+  white-space:nowrap;
+}
+.lp-brand strong span{color:#ff8a24;}
+.lp-brand p{
+  font-size:clamp(10px,2.5vw,13px);
+  letter-spacing:.16em;
+  text-align:center;
+  margin:7px 0 0;
+}
+.lp-hero .lp-badge{
+  display:flex;
+  justify-content:center;
+  width:100%;
+  box-sizing:border-box;
+  padding:10px 12px;
+  border:1px solid #ff8a2475;
+  border-radius:999px;
+  background:linear-gradient(90deg,#ff8a241a,#ff8a240d);
+  color:#ff9a3c;
+  text-align:center;
+  font-size:clamp(10px,2.8vw,14px);
+}
+.lp-hero .lp-badge i{flex:none;background:#ff8a24;box-shadow:0 0 12px #ff8a24;}
+.lp-hero h1{text-align:center;}
