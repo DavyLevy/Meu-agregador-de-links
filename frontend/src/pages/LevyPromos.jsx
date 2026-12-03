@@ -18,11 +18,11 @@ export default function LevyPromos() {
       <p className="lp-reassurance">100% gratuito · Entre pelo WhatsApp · Saia quando quiser</p>
     </section>
     <section className="lp-categories" aria-labelledby="lp-categories-title"><p className="lp-eyebrow">ACHADOS PARA TODOS OS DIAS</p><h2 id="lp-categories-title">Ofertas para você e para sua casa</h2><p>Perfumes masculinos e femininos, tênis, roupas, eletrônicos, eletrodomésticos e utilidades para casa. Tudo reunido no LEVY PROMOS para você encontrar oportunidades de comprar mais barato.</p><div className="lp-category-grid">
-      <div><span aria-hidden="true">🌸</span><strong>Perfumes e cuidados pessoais</strong></div>
-      <div><span aria-hidden="true">👟</span><strong>Tênis e roupas</strong></div>
-      <div><span aria-hidden="true">📱</span><strong>Celulares e eletrônicos</strong></div>
-      <div><span aria-hidden="true">🧺</span><strong>Eletrodomésticos</strong></div>
-      <div><span aria-hidden="true">🏠</span><strong>Casa e cozinha</strong></div>
+      <div><img src="/images/promos-perfumes.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" /><strong>Perfumes e cuidados pessoais</strong></div>
+      <div><img src="/images/promos-roupas.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" /><strong>Tênis e roupas</strong></div>
+      <div><img src="/images/promos-eletronicos.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" /><strong>Celulares e eletrônicos</strong></div>
+      <div><img src="/images/promos-eletrodomesticos.webp" alt="" width="1254" height="1254" loading="lazy" decoding="async" /><strong>Eletrodomésticos</strong></div>
+      <div><img src="/images/promos-cozinha.webp" alt="" width="1536" height="768" loading="lazy" decoding="async" /><strong>Casa e cozinha</strong></div>
     </div></section>
     <section className="lp-benefits" aria-labelledby="lp-benefits-title"><p className="lp-eyebrow">MENOS PROCURA. MAIS ACHADOS.</p><h2 id="lp-benefits-title">O que você encontra no grupo</h2>
       <div className="lp-benefit"><span aria-hidden="true">🏷️</span><div><h3>Ofertas para sua rotina</h3><p>Produtos de diferentes categorias para a casa, os cuidados pessoais e o dia a dia.</p></div></div>

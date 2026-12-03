@@ -37,3 +37,5 @@
   .lp-campaign .lp-join{transition:none}
   .lp-campaign .lp-join:hover,.lp-campaign .lp-join:active{transform:none}
 }
+
+.lp-campaign .lp-category-grid>div{padding:0;gap:0;overflow:hidden;cursor:default}.lp-category-grid img{display:block;width:100%;height:auto}.lp-category-grid strong{display:block;padding:16px;min-height:72px;box-sizing:border-box}.lp-category-grid>div:last-child strong{min-height:0}
