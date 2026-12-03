@@ -13,7 +13,7 @@ export default function LevyPromos() {
     <section className="lp-hero">
       <p className="lp-badge"><i aria-hidden="true" /> SEU PRÓXIMO ACHADO ESTÁ AQUI</p>
       <h1>Pare de pagar caro.<br /><span>Comece a aproveitar.</span></h1>
-      <div className="lp-photo-space" role="img" aria-label="Foto de Davy Levy com produtos em breve"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.3" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1.5"/><path d="m3 17 5-5 4 4 4-6 5 7"/></svg><span>Foto em breve</span></div>
+      <div className="lp-photo-space lp-photo-ready"><img src="/images/levy-promos-davy.webp" alt="Davy Levy com perfumes, tênis e produtos de tecnologia" width="1122" height="1402" fetchPriority="high" /></div>
       <a className="lp-join" href={groupUrl}><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-13.4 7.8L3 21l1.7-4.6A9 9 0 1 1 21 11.5Z"/><path d="M8 7c-2 3 3 8 6 8l2-2-3-1-1 1-2-2 1-1-1-3Z"/></svg>Entrar no grupo VIP grátis<span aria-hidden="true">→</span></a>
       <p className="lp-reassurance">100% gratuito · Entre pelo WhatsApp · Saia quando quiser</p>
     </section>
