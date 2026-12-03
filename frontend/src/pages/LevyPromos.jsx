@@ -31,6 +31,6 @@ export default function LevyPromos() {
     </section>
     <section className="lp-note"><h2>Você escolhe. Você decide.</h2><p>Entre, acompanhe as ofertas e aproveite quando fizer sentido para você. Participar do grupo não exige nenhuma compra.</p></section>
     <section className="lp-final-cta"><h2>Seu próximo achado pode estar no grupo.</h2><a className="lp-join" href={groupUrl}>Quero entrar no grupo VIP <span aria-hidden="true">→</span></a><p className="lp-reassurance">É grátis. Entre e acompanhe as ofertas.</p></section>
-    <footer><strong>LEVY PROMOS</strong><p>Uma seleção de achados por Davy Levy.</p><small>Ofertas, preços e estoques podem mudar. Confira as condições no anúncio da loja. Podemos receber comissão por compras realizadas pelos links compartilhados.</small></footer>
+    <footer><strong>LEVY PROMOS</strong><p>Uma seleção de achados por Davy Levy.</p><small>Ofertas, preços e estoques podem mudar. Confira as condições no anúncio da loja. O LEVY PROMOS é 100% gratuito. Alguns links são de afiliados e podem gerar comissões, sem custo adicional para você.</small></footer>
   </main></div>;
 }
