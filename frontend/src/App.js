@@ -1,3 +1,4 @@
+import LevyPromos from "@/pages/LevyPromos";
 import HubCapture from "@/pages/HubCapture";
 import Loja from "@/pages/Loja";
 import Carteirinha from "@/pages/Carteirinha";
@@ -20,6 +21,7 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<LinkInBio />} />
+          <Route path="/levy-promos" element={<LevyPromos />} />
           <Route path="/hub-capture" element={<HubCapture />} />
           <Route path="/loja/*" element={<Loja />} />
           <Route path="/carteirinha" element={<Carteirinha />} />
