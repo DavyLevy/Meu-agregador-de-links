@@ -207,7 +207,7 @@ export default function LinkInBio() {
 
           <DarkCardLink to="/loja" title="MINHA LOJA" description="Meus achados favoritos, organizados para você." ctaLabel="Explorar produtos" testid="card-loja" rightSlot={<IconBox><span aria-hidden="true" className="text-5xl">🛍️</span></IconBox>} />
 
-          <DarkCardLink to="/hub-capture" title="HUB CAPTURE" description="Conheça projetos remunerados para gravar sua rotina." ctaLabel="Saiba como funciona" testid="card-hub-capture" rightSlot={<IconBox><img src="/hub-capture.webp" alt="Hub Capture" className="w-full h-full object-contain" /></IconBox>} />
+          <DarkCardLink to="/hub-capture" title="HUB CAPTURE" description="Conheça projetos remunerados para gravar sua rotina." ctaLabel="Saiba como funciona" testid="card-hub-capture" rightSlot={<IconBox bg="bg-black overflow-hidden"><img src="/hub-capture.webp" alt="Hub Capture" className="w-full h-full object-cover object-center" /></IconBox>} />
 
           <DarkCardLink
             to="/carteirinha"
